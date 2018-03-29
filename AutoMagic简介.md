@@ -1,3 +1,6 @@
 # 简介
 自动化测试管理平台，可以进行用户、产品、项目、模块、测试用例、测试元素、测试关键字、测试报告的管理等。
 # 平台结构设计
+![框架](https://raw.githubusercontent.com/radiateboy/automagic/master/autoplat/static/image/jiegou.png)
+# 用例关系
+![关系](https://raw.githubusercontent.com/radiateboy/automagic/master/autoplat/static/image/guanxi.jpg)
