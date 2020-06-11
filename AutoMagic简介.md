@@ -6,7 +6,7 @@
 ![关系](https://coding-net-production-file-ci.codehub.cn/99bd07e0-abc9-11ea-9a27-ed140cca0b6a.png?sign=2Io27dRYDOQJnetgNGqc4IBUrBlhPTEyNTcyNDI1OTkmaz1BS0lEYXk4M2xGbWFTNlk0TFRkek1WTzFTZFpPeUpTTk9ZcHImZT0xNTkyMDg1NTA5JnQ9MTU5MTg2OTUwOSZyPTkxNzk0ODA4JmY9Lzk5YmQwN2UwLWFiYzktMTFlYS05YTI3LWVkMTQwY2NhMGI2YS5wbmcmYj1jb2RpbmctbmV0LXByb2R1Y3Rpb24tZmlsZQ== "guanxi.png")
 
 ## 平台页面展示
-![页面展示](https://images.gitee.com/uploads/images/2020/0522/141941_27578bb3_1176709.png "home.png")
+![页面展示](https://coding-net-production-file-ci.codehub.cn/cadd5a80-abc6-11ea-9ef9-7bf251945d73.png?sign=PT2xJKdIwzARrTOYLp036jiVhHBhPTEyNTcyNDI1OTkmaz1BS0lEYXk4M2xGbWFTNlk0TFRkek1WTzFTZFpPeUpTTk9ZcHImZT0xNTkyMDg1NjE0JnQ9MTU5MTg2OTYxNCZyPTY1OTQxMTAyJmY9L2NhZGQ1YTgwLWFiYzYtMTFlYS05ZWY5LTdiZjI1MTk0NWQ3My5wbmcmYj1jb2RpbmctbmV0LXByb2R1Y3Rpb24tZmlsZQ== "home.png")
 
 ## 用例执行log展示
-![用例执行log](https://images.gitee.com/uploads/images/2020/0522/142000_0985d248_1176709.png "rizhi.png")
+![用例执行log](https://coding-net-production-file-ci.codehub.cn/caf35380-abc6-11ea-9ef9-7bf251945d73.png?sign=PRVth949B0hxYi70P4xeKYPu17phPTEyNTcyNDI1OTkmaz1BS0lEYXk4M2xGbWFTNlk0TFRkek1WTzFTZFpPeUpTTk9ZcHImZT0xNTkyMDg1NjQ4JnQ9MTU5MTg2OTY0OCZyPTkxNTkwMDMzJmY9L2NhZjM1MzgwLWFiYzYtMTFlYS05ZWY5LTdiZjI1MTk0NWQ3My5wbmcmYj1jb2RpbmctbmV0LXByb2R1Y3Rpb24tZmlsZQ== "rizhi.png")
