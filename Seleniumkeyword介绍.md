@@ -4,7 +4,7 @@ seleniumkword是客户端执行脚本，AutoMagic的执行效果展示主要靠�
 
 ## 安装运行环境 ##
 
-在安装python、selenium、 mysqldb 的环境下运行
+在安装python、selenium、 mysqldb 、chromedriver 的环境下运行
 
 ## 目录脚本说明 ##
 
