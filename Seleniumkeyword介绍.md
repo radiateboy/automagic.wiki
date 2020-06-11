@@ -8,7 +8,7 @@ seleniumkword是客户端执行脚本，AutoMagic的执行效果展示主要靠�
 
 ## 目录脚本说明 ##
 
-**TestSuite.py  测试用例执行脚本引擎是 ，它可以通过参数实现不同的执行方式**
+**TestSuite.py  是测试用例执行脚本引擎 ，它可以通过参数实现不同的执行方式**
 
 >-t  [taskid]    指定执行的AutoMagic任务
 
