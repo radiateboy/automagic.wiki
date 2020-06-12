@@ -20,7 +20,7 @@ seleniumkword是客户端执行脚本，AutoMagic的执行效果展示主要靠�
 
 >-p  [projectid] 指定要执行的项目id，会依次执行项目中所有模块和用例状态是启用的所有用例
 
->-b  [chrome|firefox|ie|safari|nw]    指定执行用例过程所使用浏览器，默认使用chrome浏览器
+>-b  [ chrome | chrome-headless | firefox | firefox-headless | ie | safari | nw ]    指定执行用例过程所使用浏览器，默认使用chrome浏览器
 
 >-v  [1] 指定是否启用录屏功能（仅支持Linux系统，需要安装recordmydesktop录屏软件）
 
